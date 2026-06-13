@@ -1,0 +1,8 @@
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Local working files generated while preparing the repository.
+work/
+outputs/
